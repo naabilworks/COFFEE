@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: theme('fontFamily.body');
+    background-color: theme('colors.cream');
+    color: theme('colors.espresso');
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: theme('fontFamily.display');
+    font-weight: 500;
+  }
+
+  ::selection {
+    background-color: theme('colors.bronze');
+    color: theme('colors.ivory');
+  }
+
+  :focus-visible {
+    outline: 2px solid theme('colors.bronze');
+    outline-offset: 3px;
+  }
+
+  img {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

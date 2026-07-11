@@ -1,0 +1,17 @@
+import Navbar from './components/layout/Navbar.jsx';
+import Footer from './components/layout/Footer.jsx';
+import AppRoutes from './routes/index.jsx';
+
+function App() {
+  return (
+    <div className="flex min-h-screen flex-col bg-cream text-espresso antialiased">
+      <Navbar />
+      <main className="flex-1">
+        <AppRoutes />
+      </main>
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
